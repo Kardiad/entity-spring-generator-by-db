@@ -1,7 +1,7 @@
 package enums;
 
 public enum Enviroment {
-    CONNECTION("[jdbc urlsss]"),
+    CONNECTION("[jdbc url]"),
     DATABASE_NAME("[database]"),
     USER("[user]"),
     PASSWORD("[password]"),
