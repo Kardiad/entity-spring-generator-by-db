@@ -2,7 +2,7 @@
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
-/src/enums/Enviroment.java
+src/enum/Enviroment.java
 
 ### Eclipse ###
 .apt_generated
