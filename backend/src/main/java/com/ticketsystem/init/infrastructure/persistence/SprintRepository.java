@@ -50,7 +50,7 @@ public class SprintRepository implements SprintServiceInterface {
             null,
             LocalDateTime.now()
         );
-        entity = this.sprintRepository.save(entity);
+        this.sprintRepository.save(entity);
         Proyect proyect = this.proyectRepsoitory.findById(entity.getProyectId()).get();
         Statuses statusProyect = this.statusRepository.findById(proyect.getStatusId()).get();
         Statuses statusEntity = this.statusRepository.findById(entity.getStatusId()).get();

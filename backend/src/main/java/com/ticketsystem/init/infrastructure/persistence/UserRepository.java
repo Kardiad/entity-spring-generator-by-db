@@ -59,4 +59,10 @@ public class UserRepository implements UserServiceInterface {
         }
         return null;
     }
+
+    @Override
+    @Transactional
+    public Iterable<User> findByIds(Iterable<Long> usersId){
+        return this.userRepository.findAllById(usersId);
+    }
 }

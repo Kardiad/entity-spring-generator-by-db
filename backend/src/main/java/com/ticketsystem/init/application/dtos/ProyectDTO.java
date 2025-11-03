@@ -117,7 +117,15 @@ public class ProyectDTO {
     }
     
     public ProyectDTO fromEntities(Proyect proyect, User user, Statuses status){
-        
+        this.id = proyect.getId();
+        this.createdBy = proyect.getCreatedBy();
+        this.createdByUser = new UserDTO().fromEntities(user);
+        this.name = proyect.getName();
+        this.description = proyect.getDescription();
+        this.statusId = proyect.getStatusId();
+        this.status = new StatusesDTO().fromEntities(status);
+        this.updatedAt = proyect.getCreatedAt();
+        this.createdAt = proyect.getCreatedAt();
         return this;
     }
 

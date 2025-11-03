@@ -28,7 +28,7 @@ public class CreateSprintUseCase {
 
     public SprintDTO execute(SprintDTO entityDto){
         SprintDAO entityDao = new SprintDAO(
-            null,
+            entityDto.getId(),
             entityDto.getName(),
             entityDto.getDescription(),
             entityDto.getProyectId(),
@@ -47,7 +47,7 @@ public class CreateSprintUseCase {
 
     private boolean isValid(SprintDAO entityDao){
         ProyectDTO proyect = this.proyectService.findOne(new ProyectDAO(
-            entityDao.getId(),
+            entityDao. getProyectId(),
             null, 
             null, 
             null, 

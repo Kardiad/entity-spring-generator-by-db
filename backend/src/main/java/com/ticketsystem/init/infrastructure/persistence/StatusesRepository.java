@@ -31,4 +31,13 @@ public class StatusesRepository implements StatusesServiceInterface {
         return null;
     }
 
+    @Override
+    public Statuses findById(StatusesDAO statusesDAO) {
+        Statuses status = this.statusesRepositoryInterface.findById(statusesDAO.getId()).get();
+        if(status != null){
+            return status;
+        }
+        return null;
+    }
+
 }

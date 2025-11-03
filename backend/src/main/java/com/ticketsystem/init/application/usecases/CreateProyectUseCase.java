@@ -3,7 +3,6 @@ package com.ticketsystem.init.application.usecases;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.ticketsystem.init.infrastructure.entities.Statuses;
 import com.ticketsystem.init.infrastructure.persistence.ProjectRepository;
 import com.ticketsystem.init.infrastructure.persistence.StatusesRepository;
 import com.ticketsystem.init.infrastructure.persistence.UserRepository;
@@ -24,7 +23,7 @@ public class CreateProyectUseCase {
     @Autowired
     StatusesRepository statusesRepository;
 
-    public ProyectDTO execute(ProyectDTO proyect) {
+    public ProyectDTO execute(ProyectDTO proyect) {        
         ProyectDAO dao = new ProyectDAO(
                 null,
                 proyect.getCreatedBy(),

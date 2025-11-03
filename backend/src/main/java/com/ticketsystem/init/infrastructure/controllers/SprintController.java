@@ -23,8 +23,8 @@ public class SprintController {
     @PostMapping()
     public ResponseEntity<?> create(@RequestBody SprintDTO entity) {
         SprintDTO sprint = createSprintUseCase.execute(entity);
-        if(sprint != null){
-            return ResponseEntity.status(HttpStatus.OK).body(entity);
+        if(sprint != null){            
+            return ResponseEntity.status(HttpStatus.OK).body(sprint);
         }
         return ResponseEntity.status(HttpStatus.BAD_REQUEST).body("You need add name, proyectId, statusIds");
         

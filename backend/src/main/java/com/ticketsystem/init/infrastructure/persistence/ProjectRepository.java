@@ -4,8 +4,6 @@ import java.time.LocalDateTime;
 import org.springframework.stereotype.Repository;
 
 import com.ticketsystem.init.application.dtos.ProyectDTO;
-import com.ticketsystem.init.application.dtos.StatusesDTO;
-import com.ticketsystem.init.application.dtos.UserDTO;
 import com.ticketsystem.init.domain.entities.ProyectDAO;
 import com.ticketsystem.init.domain.repositories.ProyectRepositoryInterface;
 import com.ticketsystem.init.domain.repositories.StatusesRepositoryInterface;

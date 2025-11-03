@@ -2,6 +2,8 @@ package com.ticketsystem.init.application.dtos;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+import java.util.List;
+import java.util.Map;
 
 import com.ticketsystem.init.infrastructure.entities.Proyect;
 import com.ticketsystem.init.infrastructure.entities.Sprint;
@@ -20,6 +22,8 @@ public class SprintDTO {
     private LocalDate endDate;
     private LocalDateTime updatedAt;
     private LocalDateTime createdAt;
+    List<Long> usersAssingedId;
+    List<Map<Long,UserDTO>> usersAsigned;
 
     public SprintDTO(
             Long id,
