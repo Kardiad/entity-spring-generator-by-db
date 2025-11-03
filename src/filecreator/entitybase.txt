@@ -1,0 +1,14 @@
+package {{entityPackage}};
+
+import jakarta.persistence.*;
+{{packages}}
+
+@Entity
+@Table(name = "{{tableName}}")
+public class {{entity}} {
+
+    public {{entity}}() {}
+
+    {{data}}
+
+}
